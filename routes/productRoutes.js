@@ -4,6 +4,6 @@ const router = express.Router();
 const { getProducts } = require("../controllers/productController");
 
 // GET all products
-router.get("/", getProducts);
+router.get("/:id", getProductById);
 
 module.exports = router;
