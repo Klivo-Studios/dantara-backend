@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Soft Bristle Toothbrush",
+    "description": "Gentle toothbrush with soft bristles for daily oral care.",
+    "price": 250,
+    "category": "Toothbrush",
+    "image": "toothbrush.jpg"
+  },
+  {
+    "name": "Whitening Toothpaste",
+    "description": "Fluoride toothpaste for cleaner and brighter teeth.",
+    "price": 350,
+    "category": "Toothpaste",
+    "image": "toothpaste.jpg"
+  },
+  {
+    "name": "Fresh Mint Mouthwash",
+    "description": "Alcohol-free mouthwash for fresh breath and healthy gums.",
+    "price": 550,
+    "category": "Mouthwash",
+    "image": "mouthwash.jpg"
+  },
+  {
+    "name": "Orthodontic Braces Care Kit",
+    "description": "Complete cleaning kit designed for braces.",
+    "price": 1200,
+    "category": "Orthodontics",
+    "image": "braceskit.jpg"
+  },
+  {
+    "name": "Dental Floss",
+    "description": "Waxed dental floss for effective plaque removal.",
+    "price": 180,
+    "category": "Floss",
+    "image": "floss.jpg"
+  },
+  {
+    "name": "Floss Picks",
+    "description": "Convenient floss picks for easy cleaning between teeth.",
+    "price": 220,
+    "category": "Floss",
+    "image": "flosspicks.jpg"
+  },
+  {
+    "name": "Disposable Dental Gloves",
+    "description": "Latex-free disposable examination gloves.",
+    "price": 450,
+    "category": "Safety",
+    "image": "gloves.jpg"
+  },
+  {
+    "name": "Kids Toothbrush",
+    "description": "Soft toothbrush specially designed for children.",
+    "price": 200,
+    "category": "Kids",
+    "image": "kidsbrush.jpg"
+  },
+  {
+    "name": "Kids Strawberry Toothpaste",
+    "description": "Fluoride toothpaste with a kid-friendly strawberry flavor.",
+    "price": 300,
+    "category": "Kids",
+    "image": "kidstoothpaste.jpg"
+  },
+  {
+    "name": "Disposable Face Mask",
+    "description": "Protective 3-layer disposable face mask.",
+    "price": 150,
+    "category": "Safety",
+    "image": "mask.jpg"
+  },
+  {
+    "name": "Complete Oral Care Kit",
+    "description": "Includes toothbrush, toothpaste, floss, and mouthwash.",
+    "price": 1350,
+    "category": "Oral Care",
+    "image": "oralcare.jpg"
+  },
+  {
+    "name": "Dental Pain Relief Gel",
+    "description": "Fast relief for toothache and gum irritation.",
+    "price": 480,
+    "category": "Medicine",
+    "image": "painrelief.jpg"
+  },
+  {
+    "name": "Clear Retainer Case",
+    "description": "Protective storage case for retainers and aligners.",
+    "price": 400,
+    "category": "Orthodontics",
+    "image": "retainer.jpg"
+  },
+  {
+    "name": "Tongue Cleaner",
+    "description": "Removes bacteria and helps reduce bad breath.",
+    "price": 180,
+    "category": "Oral Care",
+    "image": "tongue.jpg"
+  },
+  {
+    "name": "Travel Dental Kit",
+    "description": "Portable oral care kit for travelling.",
+    "price": 750,
+    "category": "Travel",
+    "image": "travelkit.jpg"
+  }
+]

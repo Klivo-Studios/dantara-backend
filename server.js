@@ -6,6 +6,7 @@ dotenv.config();
 
 const connectDB = require("./config/db");
 const productRoutes = require("./routes/productRoutes");
+const inquiryRoutes = require("./routes/inquiryRoutes");
 
 const app = express();
 
@@ -25,6 +26,7 @@ app.use("/api/products", (req, res, next) => {
 });
 
 app.use("/api/products", productRoutes);
+app.use("/api/inquiries", inquiryRoutes);
 
 const PORT = process.env.PORT || 5000;
 
